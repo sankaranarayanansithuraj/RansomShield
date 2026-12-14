@@ -1,0 +1,63 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Node.js
+node_modules/
+dist/
+build/
+.vite/
+npm-debug.log*
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+secrets/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Sensitive runtime data
+*.log
+*.evtx
+*.pcap
+*.pcapng
+logs/
+runtime/
+evidence/
+backups/
+quarantine/
+protected-files/
+test-data/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Packaging
+*.exe
+*.msi
+*.spec
+
+# Temporary files
+*.tmp
+*.bak
